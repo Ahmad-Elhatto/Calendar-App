@@ -1,0 +1,12 @@
+# Gradle build directories and cache
+/build/
+/.gradle/
+
+# IDE files (IntelliJ, VS Code, etc.)
+/.vscode/
+.idea/
+*.iml
+
+# Data and logs
+/data/
+*.log
