@@ -50,7 +50,7 @@ The use case diagram outlines the primary interactions between the **User** and 
 1.  **Java**: Ensure Java 8 or a later version is installed on your system.
 2.  **Clone the Repository**:
     ```bash
-    git clone git@github.com:Ahmad-Elhatto/Calendar-App.git
+    git clone https://github.com/Ahmad-Elhatto/Calendar-App.git
     ```
 3.  **Navigate to the Project Directory**: Open a terminal and move into the project folder.
     ```bash
