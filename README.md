@@ -28,8 +28,6 @@ The system includes a variety of functional features for event and task manageme
 ***
 
 ## 🗺️ **Diagrams**
-
-## 🗺️ **Diagrams**
 This section provides a visual overview of the system's architecture, including its use cases, processes, and internal structure.
 
 ### **Use Case Diagram**
@@ -45,6 +43,7 @@ The use case diagram outlines the primary interactions between the **User** and 
 
 <img src="assets/diagrams/ClassDiagram.png" width="800" alt="Use Case Diagram">
 
+***
 
 ## ⚙️ **Prerequisites and How to Run**
 
